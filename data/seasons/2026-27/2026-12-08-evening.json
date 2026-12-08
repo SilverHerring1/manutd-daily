@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-08-evening",
+  "date": "2026-12-08",
+  "period": "evening",
+  "issue_number": 572,
+  "title": "曼联晚报",
+  "item_count": 2,
+  "section_count": 1,
+  "sections": [
+    {
+      "id": "preview",
+      "title": "赛前",
+      "items": [
+        {
+          "id": "leipzig",
+          "title": "今晚对莱比锡，约罗马丁内斯都缺",
+          "summary": "欧冠联赛阶段第 6 轮，曼联主场；两名中卫都上不了，努萨是莱比锡的主要威胁。",
+          "body_html": "<p>今晚 20:00（英国时间），曼联主场对莱比锡，欧冠联赛阶段第 6 轮，也是今年欧战的最后一场。</p><p>约罗在对考文垂开场 4 分钟伤退，马丁内斯同样缺席。波切蒂诺把约罗的伤归到准备时间不足。</p><p>前 5 轮 2 胜 1 平 2 负，7 分，排第 19。莱比锡的努萨本赛季 20 场造 19 球，是主要威胁。12 月 13 日主场对水晶宫，是曼联今年最后一场联赛。</p>",
+          "sources": [
+            {
+              "text": "曼联官网 · 赛前伤情",
+              "url": "https://www.manutd.com/en/news/team-news-for-leipzig-clash-from-mauricio-pochettino"
+            },
+            {
+              "text": "曼晚 · 赛前动态",
+              "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-glazers-35024363"
+            }
+          ],
+          "source_name": "赛前",
+          "published_at": "12-08 10:00"
+        },
+        {
+          "id": "takeover",
+          "title": "两个买家在看，球迷还要抗议",
+          "summary": "沙特财团在评估收购，卡塔尔集团观望；球迷誓言扰乱每个主场，俱乐部和欧足联开会。",
+          "body_html": "<p>据《曼晚》记者 Mike Keegan，一个由“私人公民和基金”组成的沙特财团在评估收购，另一个卡塔尔集团在观望。</p><p>阿夫拉姆·格雷泽上周末接受天空新闻采访，暗示不打算卖；有说法称他们想等新球场建好再套现。</p><p>球迷誓言扰乱每一个主场。俱乐部今天上午和莱比锡、欧足联开会，讨论抗议导致延赛的风险——极端情况下有被判弃权的可能。</p><p>俱乐部还给全体员工发了邮件，提醒卡灵顿可能出现抗议。</p>",
+          "sources": [
+            {
+              "text": "曼晚 · 收购与抗议",
+              "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-glazers-35024363"
+            },
+            {
+              "text": "曼晚 · 员工提醒邮件",
+              "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-alert-staff-carrington-35024998"
+            }
+          ],
+          "source_name": "曼晚",
+          "published_at": "12-08 12:00"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "title": "编辑短评",
+    "body": "今晚是老特拉福德今年最后一场欧战。看台上会发生什么，比比分更难猜。"
+  },
+  "hero": {
+    "src": "./media/news/news-2026-27-2026-12-08-evening-poche.jpg",
+    "alt": "波切蒂诺（赛前）",
+    "width": 640,
+    "height": 403
+  }
+}

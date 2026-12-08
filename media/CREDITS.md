@@ -46,6 +46,10 @@
 | `news/news-2026-27-2026-11-22-evening-preview.jpg` | 伊拉奥拉与波切蒂诺（Getty via Al Jazeera） | 11-22 晚报 头图 |
 | `news/news-2026-27-2026-11-23-morning-anfield.jpg` | 波切蒂诺在安菲尔德（Getty via Independent） | 11-23 早报 头图 |
 | `news/news-2026-27-2026-11-23-evening-lammens.jpg` | 波切蒂诺安慰拉门斯（BBC Sport/Getty） | 11-23 晚报 头图 |
+| `news/news-2026-27-2026-11-26-morning-sporting.jpg` | 苏亚雷斯庆祝（AFP via ESPN） | 11-26 早报 头图 |
+| `news/news-2026-27-2026-12-06-morning-coventry.jpg` | 曼联 3-1 考文垂（NBC Sports） | 12-06 早报 头图 |
+| `news/news-2026-27-2026-12-06-evening-protest.jpg` | 卡灵顿外的抗议（海峡时报） | 12-06 晚报 头图 |
+| `news/news-2026-27-2026-12-08-evening-poche.jpg` | 波切蒂诺（懂球帝配图） | 12-08 晚报 头图 |
 | `news/news-2026-27-2026-11-14-evening-presser.jpg` | 波切蒂诺特写（懂球帝配图） | 11-14 晚报 头图 |
 | `news/news-2026-27-2026-11-15-evening-coach.jpg` | 波切蒂诺在美国队比赛前握拳（Wikimedia，Bryan Berlin，CC BY-SA 4.0） | 11-15 晚报 头图 |
 | `news/news-2026-27-2026-11-16-evening-ferguson.jpg` | 弗格森与波切蒂诺交谈（懂球帝配图） | 11-16 晚报 头图 |

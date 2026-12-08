@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-06-evening",
+  "date": "2026-12-06",
+  "period": "evening",
+  "issue_number": 571,
+  "title": "曼联晚报",
+  "item_count": 1,
+  "section_count": 1,
+  "sections": [
+    {
+      "id": "news",
+      "title": "场外要闻",
+      "items": [
+        {
+          "id": "pl",
+          "title": "波切蒂诺：英超把我们推上场",
+          "summary": "赛后他点名英超的赛程处理，把约罗的伤归到准备时间不足。",
+          "body_html": "<p>“我们非常失望，英超就是这样把我们推上场的。”赛后发布会上，波切蒂诺说得很直接。</p><p>“这很悲哀，现在我们失去了一个球员，不知道要缺多久。”</p><p>“莱尼很沮丧，这是他职业生涯第一次受伤。我直接问他：‘你觉得是因为没有足够时间准备吗？’他说是。”</p><p>他还说，球队抵达球场时，距离开球不到一小时。英超官方没有回应。</p>",
+          "sources": [
+            {
+              "text": "曼晚 · 发布会与伤情",
+              "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-glazers-35024363"
+            },
+            {
+              "text": "曼晚 · 约罗伤情",
+              "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-leny-yoro-told-mauricio-35021976"
+            }
+          ],
+          "source_name": "赛后发布会",
+          "published_at": "12-06 09:00",
+          "quote": {
+            "zh": "莱尼很沮丧，这是他职业生涯第一次受伤。我直接问他：“你觉得是因为没有足够时间准备吗？”他说是。",
+            "who": "Mauricio Pochettino（波切蒂诺）",
+            "when": "12 月 5 日赛后发布会"
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "title": "编辑短评",
+    "body": "一场赢球之后，主教练的发布会还在讲赛程。这就是现在的曼联，赢一场也松不下来。"
+  },
+  "hero": {
+    "src": "./media/news/news-2026-27-2026-12-06-evening-protest.jpg",
+    "alt": "卡灵顿外的抗议",
+    "width": 1200,
+    "height": 630
+  }
+}

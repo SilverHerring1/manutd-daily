@@ -1,0 +1,45 @@
+{
+  "id": "2026-11-26-morning",
+  "date": "2026-11-26",
+  "period": "morning",
+  "issue_number": 568,
+  "title": "曼联早报",
+  "item_count": 1,
+  "section_count": 1,
+  "sections": [
+    {
+      "id": "matches",
+      "title": "昨夜战报",
+      "items": [
+        {
+          "id": "sporting",
+          "title": "体育 2-2 曼联，拉门斯两次送礼",
+          "summary": "三次点球、两个被吹掉的进球、一次脱手——波切蒂诺的首胜，又被门将送走。",
+          "body_html": "<p>第 33 分钟，马丁内斯禁区内放倒卡塔莫，苏亚雷斯的点球被拉门斯扑出；但拉门斯扑救后情绪上头，冲出禁区撞倒阿劳霍，主裁再判点球，苏亚雷斯这次打进。</p><p>第 40 分钟，阿马德补射入网被吹——裁判提前鸣哨，VAR 无法介入。</p><p>第 48 分钟，布鲁诺点球扳平；第 50 分钟，他的射门打中门前草皮上的坑，弹起来越过门将，2-2 反超。</p><p>第 80 分钟，拉门斯在苏亚雷斯干扰下脱手，比分再平；补时蒂勒曼斯两黄变一红。5 轮 7 分，欧冠联赛阶段第 19。</p>",
+          "sources": [
+            {
+              "text": "ESPN · 战报",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401915373"
+            },
+            {
+              "text": "UEFA · 比赛中心",
+              "url": "https://www.uefa.com/uefachampionsleague/match/2049637--sporting-cp-vs-man-utd/"
+            }
+          ],
+          "source_name": "欧冠联赛阶段",
+          "published_at": "11-26 04:00"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "title": "编辑短评",
+    "body": "三次点球，两次被吹，一次脱手。波切蒂诺的首胜，被自己的门将按住不放。"
+  },
+  "hero": {
+    "src": "./media/news/news-2026-27-2026-11-26-morning-sporting.jpg",
+    "alt": "里斯本，苏亚雷斯庆祝",
+    "width": 1296,
+    "height": 729
+  }
+}

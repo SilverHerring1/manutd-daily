@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-06-morning",
+  "date": "2026-12-06",
+  "period": "morning",
+  "issue_number": 570,
+  "title": "曼联早报",
+  "item_count": 2,
+  "section_count": 1,
+  "sections": [
+    {
+      "id": "matches",
+      "title": "昨夜战报",
+      "items": [
+        {
+          "id": "coventry",
+          "title": "曼联 3-1 考文垂，波帅首胜",
+          "summary": "库尼亚 8 分钟两球、布鲁诺 30 分钟破门，半场三球；下半场被扳回一个。",
+          "body_html": "<p>第 8 分钟，布鲁诺直塞，库尼亚推射远角；第 10 分钟，还是库尼亚，2-0。</p><p>第 30 分钟，布鲁诺禁区前沿抽射挂死角，3-0。半场三球，是曼联 2021 年 12 月以来英超首次做到。</p><p>第 53 分钟，鲁多尼点球扳回一个，3-1。</p><p>这是波切蒂诺的第 5 场，第一场胜利。13 轮 11 分，升到第 18，仍在降级区。下一场是 12 月 13 日主场对水晶宫。</p>",
+          "sources": [
+            {
+              "text": "NBC Sports · 战报",
+              "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-coventry-live-updates-score-goals-highlights-stats-2026-december-5"
+            }
+          ],
+          "source_name": "英超第 14 轮",
+          "published_at": "12-06 02:30"
+        },
+        {
+          "id": "protest",
+          "title": "开球推迟 95 分钟，大巴被围",
+          "summary": "约 80 名抗议者围住球队大巴，曼联用了三个半小时才离开卡灵顿。",
+          "body_html": "<p>原定 15:00 开球，实际 16:35——曼联的大巴在卡灵顿被约 80 名抗议者围住，球队用了三个半小时才离开训练基地。</p><p>警方到场清路，抗议过程中没有逮捕。看台上的怒火指向格雷泽家族、拉特克利夫和 CEO 贝拉达。</p><p>波切蒂诺赛前下车和抗议者对话；布鲁诺赛后向考文垂道歉：“我们为让对手等这么久感到抱歉。”</p>",
+          "sources": [
+            {
+              "text": "海峡时报 · 抗议与延赛",
+              "url": "https://www.straitstimes.com/sport/football/manchester-united-supporters-protest-at-carrington-ahead-of-coventry-game"
+            }
+          ],
+          "source_name": "抗议延赛",
+          "published_at": "12-05 23:00"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "title": "编辑短评",
+    "body": "等了 95 分钟，等来一场 3-1。至少这一天，球迷是鼓掌送球队下场的。"
+  },
+  "hero": {
+    "src": "./media/news/news-2026-27-2026-12-06-morning-coventry.jpg",
+    "alt": "曼联 3-1 考文垂",
+    "width": 1200,
+    "height": 675
+  }
+}

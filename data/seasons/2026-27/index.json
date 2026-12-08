@@ -5,13 +5,17 @@
   "kind": "main",
   "source": "hand-written",
   "generated_at": "2026-11-12T14:46:45+08:00",
-  "count": 38,
+  "count": 43,
   "matchCount": 10,
-  "newsCount": 20,
+  "newsCount": 22,
   "record": null,
   "first": "2026-07-13",
-  "last": "2026-11-23",
+  "last": "2026-12-08",
   "dates": [
+    "2026-12-08",
+    "2026-12-06",
+    "2026-11-29",
+    "2026-11-26",
     "2026-11-23",
     "2026-11-22",
     "2026-11-20",
@@ -827,6 +831,90 @@
         "alt": "波切蒂诺安慰门将拉门斯",
         "width": 1200,
         "height": 675
+      },
+      "kind": "news"
+    },
+    {
+      "id": "2026-11-26-morning",
+      "date": "2026-11-26",
+      "period": "morning",
+      "issue_number": 568,
+      "title": "曼联早报",
+      "item_count": 1,
+      "section_count": 1,
+      "season": "2026/27",
+      "archive": false,
+      "hero": {
+        "src": "./media/news/news-2026-27-2026-11-26-morning-sporting.jpg",
+        "alt": "里斯本，苏亚雷斯庆祝",
+        "width": 1296,
+        "height": 729
+      },
+      "kind": "match"
+    },
+    {
+      "id": "2026-11-29-morning",
+      "date": "2026-11-29",
+      "period": "morning",
+      "issue_number": 569,
+      "title": "曼联早报",
+      "item_count": 1,
+      "section_count": 1,
+      "season": "2026/27",
+      "archive": false,
+      "kind": "match"
+    },
+    {
+      "id": "2026-12-06-morning",
+      "date": "2026-12-06",
+      "period": "morning",
+      "issue_number": 570,
+      "title": "曼联早报",
+      "item_count": 2,
+      "section_count": 1,
+      "season": "2026/27",
+      "archive": false,
+      "hero": {
+        "src": "./media/news/news-2026-27-2026-12-06-morning-coventry.jpg",
+        "alt": "曼联 3-1 考文垂",
+        "width": 1200,
+        "height": 675
+      },
+      "kind": "match"
+    },
+    {
+      "id": "2026-12-06-evening",
+      "date": "2026-12-06",
+      "period": "evening",
+      "issue_number": 571,
+      "title": "曼联晚报",
+      "item_count": 1,
+      "section_count": 1,
+      "season": "2026/27",
+      "archive": false,
+      "hero": {
+        "src": "./media/news/news-2026-27-2026-12-06-evening-protest.jpg",
+        "alt": "卡灵顿外的抗议",
+        "width": 1200,
+        "height": 630
+      },
+      "kind": "news"
+    },
+    {
+      "id": "2026-12-08-evening",
+      "date": "2026-12-08",
+      "period": "evening",
+      "issue_number": 572,
+      "title": "曼联晚报",
+      "item_count": 2,
+      "section_count": 1,
+      "season": "2026/27",
+      "archive": false,
+      "hero": {
+        "src": "./media/news/news-2026-27-2026-12-08-evening-poche.jpg",
+        "alt": "波切蒂诺（赛前）",
+        "width": 640,
+        "height": 403
       },
       "kind": "news"
     }
